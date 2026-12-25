@@ -1,0 +1,21 @@
+#!name = 车来了去广告
+#!desc = 移除车来了微信小程序及 App 开屏广告、首页横幅、引导/线路页广告与广告总开关
+#!openUrl = https://apps.apple.com/app/id580550912
+#!author = Unreal-Null
+#!homepage = https://github.com/Unreal-Null/Loon-Plugins
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Chelaile.png
+#!tag = 去广告
+#!date = 2026-12-25
+
+[Rule]
+DOMAIN, atrace.chelaile.net.cn, REJECT
+DOMAIN, logs.chelaile.net.cn, REJECT
+
+[Rewrite]
+^https?:\/\/web\.chelaile\.net\.cn\/api\/adpub\/adv!handleLog\.action reject-200
+
+[Script]
+http-response ^https?:\/\/web\.chelaile\.net\.cn\/((api\/)?adpub\/|api\/bus-side\/appToggle\/getStatus) requires-body=true, script-path=https://raw.githubusercontent.com/Unreal-Null/Loon-Plugins/main/Scripts/chelaile_ad_block.js, tag=车来了去广告
+
+[Mitm]
+hostname = web.chelaile.net.cn
