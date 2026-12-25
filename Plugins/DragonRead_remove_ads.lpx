@@ -1,7 +1,9 @@
 #!name = 番茄小说与红果短剧去广告
 #!desc = 拦截番茄小说、红果短剧开屏广告、视频插播广告、动态弹窗组件与广告埋点（纯域名拦截，无需 MITM，兼容 -lf/-lq 等新机房后缀）
+#!openUrl = https://apps.apple.com/app/id1468454200
 #!author = Unreal-Null
 #!homepage = https://github.com/Unreal-Null/Loon-Plugins
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/DragonRead.png
 #!tag = 去广告
 #!date = 2026-12-25
 
