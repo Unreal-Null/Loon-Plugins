@@ -1,7 +1,9 @@
 #!name = 航旅纵横去广告
 #!desc = 移除航旅纵横开屏广告、首页广告位、央视频横幅与广告图片素材
+#!openUrl = https://apps.apple.com/app/id480161784
 #!author = Unreal-Null
 #!homepage = https://github.com/Unreal-Null/Loon-Plugins
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Umetrip.png
 #!tag = 去广告
 #!date = 2026-12-25
 
