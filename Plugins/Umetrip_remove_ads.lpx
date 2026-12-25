@@ -1,0 +1,19 @@
+#!name = 航旅纵横去广告
+#!desc = 移除航旅纵横开屏广告、首页广告位、央视频横幅与广告图片素材
+#!author = Unreal-Null
+#!homepage = https://github.com/Unreal-Null/Loon-Plugins
+#!tag = 去广告
+#!date = 2026-12-25
+
+[Rule]
+URL-REGEX, ^https?:\/\/(discardrp|startup)\.umetrip\.com\/gateway\/api\/umetrip\/native, REJECT
+DOMAIN, fantasy.umetrip.com, REJECT
+
+[Rewrite]
+^https?:\/\/oss\.umetrip\.com\/fs\/advert\/ reject-img
+
+[Script]
+http-request ^https?:\/\/(umehome|home|sns|opactivity)\.umetrip\.com\/gateway\/api\/umetrip\/native script-path=https://raw.githubusercontent.com/Unreal-Null/Loon-Plugins/main/Scripts/umetrip_ad_block.js, tag=航旅纵横去广告
+
+[Mitm]
+hostname = umehome.umetrip.com, home.umetrip.com, sns.umetrip.com, opactivity.umetrip.com, oss.umetrip.com, 114.115.217.129
